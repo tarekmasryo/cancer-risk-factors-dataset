@@ -9,7 +9,7 @@
 **Dataset summary:**  
 **Rows:** 2,000 | **Columns:** 21 | **Missing values:** 0 | **Duplicate rows:** 0
 
-Patient-level tabular dataset covering major **cancer risk factors** across:
+Realistic simulated patient-level dataset, designed and built from scratch by the author, covering major **cancer risk factors** across:
 
 - **Lifestyle** (smoking, alcohol use, diet, physical activity)
 - **Environment** (air pollution, occupational hazards)
@@ -18,6 +18,8 @@ Patient-level tabular dataset covering major **cancer risk factors** across:
 Targets you can model:
 - `Cancer_Type` (multiclass)
 - `Risk_Level` (Low/Medium/High) — **derived** (see leakage note)
+
+Records do not represent real patients.
 
 ---
 
